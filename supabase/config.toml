@@ -1,0 +1,10 @@
+project_id = "jamhxoofwwenkerwlpla"
+
+[functions.scrape-oftv]
+verify_jwt = false
+
+[functions.send-alerts] 
+verify_jwt = false
+
+[functions.get-analytics]
+verify_jwt = false
